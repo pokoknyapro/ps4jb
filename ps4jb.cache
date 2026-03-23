@@ -1,0 +1,16 @@
+CACHE MANIFEST
+# PSFree-Lapse
+
+index.html
+505exploit.js
+672entrypoint.js
+672kexploit.js
+psfree_lapse_helpers.js
+kpatches.js
+payload.bin
+psfree.js
+lapse.js
+main.js
+
+NETWORK:
+*
